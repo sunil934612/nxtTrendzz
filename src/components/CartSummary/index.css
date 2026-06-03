@@ -1,0 +1,25 @@
+.checkout-button {
+  font-family: 'Roboto';
+  font-weight: 600;
+  font-size: 15px;
+  padding: 8px 16px;
+  color: #ffffff;
+  background-color: #0967d2;
+  border: none;
+  border-radius: 4px;
+  margin-left: 14px;
+  cursor: pointer;
+  outline: none;
+  width: 300px;
+  margin-bottom: 20px;
+}
+.cart-summary-container {
+  align-self: flex-end;
+}
+.order-total-value {
+  font-size: 20px;
+  padding-left: 10px;
+}
+.total-items {
+  padding-left: 10px;
+}
